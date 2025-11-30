@@ -1,0 +1,49 @@
+# ========================
+# ZONA BACKEND (Django)
+# ========================
+
+# Entornos virtuales (¡NUNCA SUBIR!)
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python (Basura automática)
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos local (Tus datos de prueba no deben subir)
+db.sqlite3
+db.sqlite3-journal
+
+# Variables de entorno y secretos (¡SEGURIDAD CRÍTICA!)
+.env
+.env.local
+
+# Carpetas de medios (si subes fotos de prueba)
+media/
+
+
+# ========================
+# ZONA FRONTEND (React)
+# ========================
+
+# Dependencias de Node (¡Esto pesa gigas, nunca subir!)
+node_modules/
+frontend/node_modules/
+
+# Archivos de distribución (Lo que genera el build)
+dist/
+build/
+
+# Logs de errores de npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# ========================
+# SISTEMA OPERATIVO
+# ========================
+.DS_Store
+Thumbs.db
