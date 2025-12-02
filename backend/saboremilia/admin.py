@@ -31,6 +31,15 @@ class OpcionCompraInline(admin.TabularInline):
     extra = 1 
     fields = ('nombre', 'precio', 'multiplicador_paquete', 'valor_unidades', 'stock', 'disponible')
 
+@admin.register(OpcionCompra)
+class OpcionCompraAdmin(ImportExportModelAdmin):
+    # Esto te permitirá ver la lista completa de todos los precios de todos los productos
+    list_display = ('producto', 'nombre', 'precio', 'valor_unidades', 'disponible')
+    list_filter = ('producto', 'disponible')
+    search_fields = ('producto__nombre', 'nombre')
+    # Habilitamos import/export
+    resource_class = None
+
 @admin.register(Producto)
 class ProductoAdmin(ImportExportModelAdmin): 
     list_display = ('nombre', 'categoria', 'es_configurable', 'disponible', 'unidades_base', 'limite_variedades')
