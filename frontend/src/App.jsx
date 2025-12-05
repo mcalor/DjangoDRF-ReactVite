@@ -10,7 +10,9 @@ function App() {
     const obtenerProductos = async () => {
       try {
         // Petición a tu API Django
-        const respuesta = await axios.get('http://127.0.0.1:8000/api/productos/')
+        // const respuesta = await axios.get('http://127.0.0.1:8000/api/productos/')
+        const respuesta = await axios.get('http://192.168.1.77:8000/api/productos/')
+        
         setProductos(respuesta.data)
         setLoading(false)
       } catch (err) {

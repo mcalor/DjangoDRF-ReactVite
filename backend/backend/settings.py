@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-q#o_oxbqzhn12is*v-a=_zsu9s5t=dmy#&0izqmx56iu9el#17
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '192.168.1.77',
+    
+]
 
 
 # Application definition
@@ -129,4 +133,6 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # OJO: Escríbelo tal cual, SIN la barra "/" al final
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    'http://192.168.1.77:5173'
+
 ]
